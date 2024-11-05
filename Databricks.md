@@ -67,7 +67,7 @@ Compared to classic, the current Delta Live Tables tier is Serverless
 - Enterprise: $0.50 / DBU
 
 ## Performance
-[Benchmark on aws]https://www.databricks.com/blog/2017/07/12/benchmarking-big-data-sql-platforms-in-the-cloud.html
+[Benchmark on aws](https://www.databricks.com/blog/2017/07/12/benchmarking-big-data-sql-platforms-in-the-cloud.html)
 - TPC-DS v2.4 (1000 scale factor)
 - aws machine
   - 44 vcpu, 336 GB memory
