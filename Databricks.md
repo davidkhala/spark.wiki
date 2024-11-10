@@ -8,10 +8,7 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 # Databricks Cloud
 ## Community Cloud
 
-Community Edition is a limited, single node version of Databricks for personal or educational use.
-
-My workspaces
-- https://community.cloud.databricks.com/?o=3468783712832931 (davidkhala@gmail.com)
+Community Edition is a limited, single node version of Databricks
 
 ### Limit
 - No **Workflows** in SaaS GUI
@@ -66,13 +63,7 @@ Compared to classic, the current Delta Live Tables tier is Serverless
 - Premium: $0.39 / DBU
 - Enterprise: $0.50 / DBU
 
-## Performance
-[Benchmark on aws](https://www.databricks.com/blog/2017/07/12/benchmarking-big-data-sql-platforms-in-the-cloud.html)
-- TPC-DS v2.4 (1000 scale factor)
-- aws machine
-  - 44 vcpu, 336 GB memory
-  - 11 r3.xlarge (1 driver, 10 workers) 
-- Databricks Runtime 3.0
 
-## Docs
-[Delta Spark/Scala API](https://docs.delta.io/latest/api/scala/spark/io/delta/index.html)
+
+
+
