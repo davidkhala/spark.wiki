@@ -22,6 +22,8 @@ Community Edition is a limited, single node version of Databricks
 
 
 ## Premium Cloud
+[Platform Tiers page](https://www.databricks.com/product/pricing/platform-addons)
+
 select cloud provider to deploy
 - [Azure Databricks](https://github.com/davidkhala/azure-utils/tree/main/data/bricks)
 - [GCP](https://github.com/davidkhala/gcp-collections/wiki/Marketplace#databricks)
