@@ -26,42 +26,11 @@ select cloud provider to deploy
 - [Azure Databricks](https://github.com/davidkhala/azure-utils/tree/main/data/bricks)
 - [GCP](https://github.com/davidkhala/gcp-collections/wiki/Marketplace#databricks)
 
-# Pricing
-k8s cluster is hidden price in Premium Cloud deployment
-## Cleanup k8s
-delete related k8s cluster manually will not help.
-- Each Databricks declares at least one cluster.
-- After manually delete, it will provision a new one.
-- To achieve this, you have to delete the Databricks workspace
-## PAYG
-- $1 per Databricks consumption unit.
-
-```
-    Premium Jobs Compute: 0.15/DBU
-    Premium Jobs Compute (Photon): 0.15/DBU
-    Premium All-purpose Compute: 0.55/DBU
-    Premium All-purpose Compute (Photon): 0.55/DBU
-    Premium DLT Core Compute: 0.20/DBU
-    Premium DLT Core Compute: (Photon) 0.20/DBU
-    Premium DLT Pro Compute: 0.25/DBU
-    Premium DLT Pro Compute (Photon): 0.25/DBU
-    Premium DLT Advanced Compute: 0.36/DBU
-    Premium DLT Advanced Compute (Photon): 0.36/DBU
-    Premium SQL Compute: 0.22/DBU
-```
 
 
-## [Delta Live Tables](https://www.databricks.com/product/delta-live-tables)
-pipeline `Product edition` is defined by `Delta Live Tables Classic`
 
-- Core (classic): streaming or batch pipelines in SQL and Python
-- Pro (classic): + handle CDC from any data source
-- Advanced (classic): + quality expectations and monitoring
 
-Compared to classic, the current Delta Live Tables tier is Serverless
-- Standard (discontinued for new customers)
-- Premium: $0.39 / DBU
-- Enterprise: $0.50 / DBU
+
 
 
 
