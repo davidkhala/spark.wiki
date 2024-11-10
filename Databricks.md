@@ -4,6 +4,7 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 
 [Partner solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
+[certification](https://www.databricks.com/learn/training/certification)
 
 
 # Databricks Cloud
