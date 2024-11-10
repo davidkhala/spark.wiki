@@ -2,6 +2,7 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 - A three-layered architecture that addresses the limitations of both Kappa and Lambda architectures, and offers the ability to update and delete data in real time.
 - Neither Kappa nor lambda
 
+[Partner solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
 
 
