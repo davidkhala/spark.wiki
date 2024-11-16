@@ -6,6 +6,9 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 
 [certification](https://www.databricks.com/learn/training/certification)
 
+# Limit
+> Databricks 并不能取代数据仓库和桌面分析工具
+
 
 # Databricks Cloud
 ## Community Cloud
