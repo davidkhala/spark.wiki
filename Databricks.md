@@ -1,6 +1,7 @@
 Databricks is [Medallion architecture](https://github.com/davidkhala/spark/wiki/Medallion-Architecture)
 - Neither Kappa nor Lambda architecture
-- 化流为微批，与Kappa思想完全相仿
+- 化流为微批，与Kappa思想完全相反
+- aka. Delta architecture
 
 
 [Partner solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
