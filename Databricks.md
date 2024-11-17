@@ -1,8 +1,6 @@
-Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa-and-delta-architectures)
-- A three-layered architecture that addresses the limitations of both Kappa and Lambda architectures, and offers the ability to update and delete data in real time.
-- Neither Kappa nor lambda
-
-Databricks is [Medallion architecture]
+Databricks is [Medallion architecture](https://github.com/davidkhala/spark/wiki/Medallion-Architecture)
+- Neither Kappa nor Lambda architecture
+- 化流为微批，与Kappa思想完全相仿
 
 
 [Partner solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
