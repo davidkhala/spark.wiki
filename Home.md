@@ -5,3 +5,5 @@ Welcome to the spark wiki!
 - 属于MPP
 
 Contributed to Apache since 2013
+# 运行原理
+> Spark 本身不复制数据，而是由存储层负责处理
