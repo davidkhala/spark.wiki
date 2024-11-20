@@ -4,6 +4,11 @@
 > 在RDD中, data is schemaless。如果要处理schema data，应使用DataFrame和Dataset
 
 - Immutable
+RDD 操作分为 Transformation 和 action
+- Lazy evaluation: Transformation 执行时，不会麻烦执行器去执行操作，因此与表数据量无关，
+  - 只是创建了一个DAG，并优化执行顺序。DAG是Databricks的execution plan
+  - 仅当对新的Dataframe执行Action时（比如`display(df)`, `df.count()`, `df.write...`），才会触发执行器
+
 
 # Spark Dataframe
 > 同Pandas或R中的Dataframe虽然类似，但不是一回事
