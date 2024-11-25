@@ -39,7 +39,7 @@ Value proposition：胜过自己动手搭建Apache Spark运行环境
 select cloud provider to deploy
 - [Azure Databricks](https://github.com/davidkhala/azure-utils/tree/main/data/bricks)
 - [GCP](https://github.com/davidkhala/gcp-collections/wiki/Marketplace#databricks)
-
+- [aws](https://github.com/davidkhala/aws-collections/wiki/databricks)
 
 
 
