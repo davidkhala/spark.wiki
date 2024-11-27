@@ -3,8 +3,26 @@ Databricks is [Medallion architecture](https://github.com/davidkhala/spark/wiki/
 - 化流为微批，与Kappa思想完全相反
 - aka. Delta architecture
 
+# Partner
+[solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
-[Partner solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
+## Partner Connect
+Ingest data
+- Fivetran
+- Rivery
+- Hevo Data
+
+Transform data
+- DBT
+- Prophecy
+
+Visualize data
+- PowerBI
+- Tableau
+- ThoughtSpot
+- Sigma Computing
+
+
 
 [certification](https://www.databricks.com/learn/training/certification)
 
