@@ -6,6 +6,7 @@ Databricks is [Medallion architecture](https://github.com/davidkhala/spark/wiki/
 # Partner
 [solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
+[certification](https://www.databricks.com/learn/training/certification)
 ## Partner Connect
 Ingest data
 - Fivetran
@@ -22,9 +23,6 @@ Visualize data
 - ThoughtSpot
 - Sigma Computing
 
-
-
-[certification](https://www.databricks.com/learn/training/certification)
 
 # Limit
 - > Databricks 并不能取代数据仓库和桌面分析工具
