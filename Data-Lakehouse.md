@@ -9,6 +9,12 @@ Lakehouse data is organized in a *schema-on-read format*
 - > Define the schema as needed rather than having a predefined schema
 - ? Data harvest
 
+# Load data into a lakehouse
 > [Microsoft](https://learn.microsoft.com/en-us/training/modules/get-started-lakehouses/2-fabric-lakehouse): You can follow the ETL (Extract, Transform, Load) process to ingest and transform data before loading to the lakehouse.
 - Why not directly load? This is anti-pattern against data lake
 - This feature gap in Lakehouse introduce market for Fivetran and other ingestion only solution
+
+data source types
+- API
+- databases
+- local files
