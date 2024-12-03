@@ -4,3 +4,10 @@ A data management architecture
 - support ACID transactions on data lake
 - enables business intelligence (BI) and machine learning (ML) on all data.
 - Introduced by Databricks
+
+Lakehouse data is organized in a *schema-on-read format*
+- > Define the schema as needed rather than having a predefined schema
+- ? Data harvest
+
+> [Microsoft](https://learn.microsoft.com/en-us/training/modules/get-started-lakehouses/2-fabric-lakehouse): You can follow the ETL (Extract, Transform, Load) process to ingest and transform data before loading to the lakehouse.
+- Why not directly load? This is anti-pattern against data lake
