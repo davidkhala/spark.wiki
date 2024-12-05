@@ -10,6 +10,10 @@ A data design pattern used to logically organize data in a lakehouse
 - it flows through each layer of the architecture (from Bronze ⇒ Silver ⇒ Gold layer tables)
 - Coined by Databricks
 
+compatible with the concept of a data mesh
+- Bronze and silver tables can be joined together in a "one-to-many" fashion
+- the data in a single upstream table("one") could be used to generate multiple downstream tables ("many").
+
 ## Ref
 - https://dataengineering.wiki/Concepts/Medallion+Architecture
 
