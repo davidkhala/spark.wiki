@@ -13,9 +13,10 @@ RDD 操作分为 Transformation 和 action
 # Spark Dataframe
 > 同Pandas或R中的Dataframe虽然类似，但不是一回事
 - The only **Recommended** data format
+- provided as part of the Spark SQL library
 
-
-# Dataset
+# Dataset (API)
 强类型的Spark Dataframe
-- 用于Scala
-- Python和R不支持强类型
+- 用于Scala和Java
+  - Python和R不支持强类型
+- provided as part of the Spark SQL library
