@@ -15,6 +15,10 @@ RDD 操作分为 Transformation 和 action
 - The only **Recommended** data format
 - provided as part of the Spark SQL library
 
+
+API docs
+- [for python](https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/dataframe.html)
+
 # Dataset (API)
 强类型的Spark Dataframe
 - 用于Scala和Java
