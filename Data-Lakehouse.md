@@ -14,7 +14,3 @@ Lakehouse data is organized in a *schema-on-read format*
 - Why not directly load? This is anti-pattern against data lake
 - This feature gap in Lakehouse introduce market for Fivetran, Azure Data Factory and other ingestion only solution
 
-data source types
-- API
-- databases
-- local files
