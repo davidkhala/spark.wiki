@@ -3,11 +3,18 @@
 
 > 在RDD中, data is schemaless。如果要处理schema data，应使用DataFrame和Dataset
 
-- Immutable
-RDD 操作分为 Transformation 和 action
-- Lazy evaluation: Transformation 执行时，不会麻烦执行器去执行操作，因此与表数据量无关，
+Immutable
+- 存储在RDD中的数据是不可修改的
+- 这让RDD的scalability很好，而且速度很快
+- 然而在很多常见的应用场景中，数据需要修改。虽然只对大型表做了少量修改，却必须重写表
+- 因此，为了进入传统数据库领域，Databricks引入了delta lake
+
+
+Lazy evaluation
+- RDD 操作分为 Transformation 和 action
+- Transformation 执行时，不会麻烦执行器去执行操作，因此与表数据量无关，
   - 只是创建了一个DAG，并优化执行顺序。DAG是Databricks的execution plan
-  - 仅当对新的Dataframe执行Action时（比如`display(df)`, `df.count()`, `df.write...`），才会触发执行器
+- 仅当对新的Dataframe执行Action时（比如`display(df)`, `df.count()`, `df.write...`），才会触发执行器
 
 
 # Spark Dataframe
