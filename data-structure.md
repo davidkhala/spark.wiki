@@ -20,6 +20,7 @@ Lazy evaluation
 # Spark Dataframe
 > 同Pandas或R中的Dataframe虽然类似，但不是一回事
 - The only **Recommended** data format
+- > DataFrame不过是门面，在底层其作用的是出色而古老的RDD
 - provided as part of the Spark SQL library
 
 
