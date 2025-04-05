@@ -11,7 +11,10 @@ Gzip
 LZ4
 - used for large data sets.
 
-LZO: LZO is a compression codec that provides a good balance between compression ratio and speed. It is designed for use in high-performance computing environments and is a popular choice for compressing Hadoop and Spark data.
+LZO
+- 表现有时比snappy好
+- 由于license的原因，没有预安装于Databricks
+- for compressing Hadoop and Spark data.
 
 Bzip2: Bzip2 is a compression codec that provides a high compression ratio but is relatively slow compared to other codecs. It is commonly used for compressing large text files and is a popular choice for archiving data.
 
