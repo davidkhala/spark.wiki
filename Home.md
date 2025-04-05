@@ -7,7 +7,7 @@ Spark was Contributed to Apache in 2013
 - 属于MPP
 - > Spark uses a "divide and conquer" approach
 - 属于MapReduce
-
+- > 实在不擅长执行大型 dataset join
 >Spark 本身不复制数据，而是由存储层负责处理
 
 Apache Spark 提供了4个组件
