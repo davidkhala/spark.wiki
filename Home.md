@@ -11,6 +11,9 @@ Spark was Contributed to Apache in 2013
 - > 实在不擅长执行大型 dataset join
 >Spark 本身不复制数据，而是由存储层负责处理
 
+> Spark 并不适合充当运营系统的平台(operation data)
+
+# Components
 Apache Spark 提供了4个组件
 - Spark Streaming
 - Spark MLlib
